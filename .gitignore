@@ -1,0 +1,59 @@
+```gitignore
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# coverage
+/coverage
+
+# local cache/temp
+.cache/
+.tmp/
+
+# amplify
+.amplify-hosting/
+
+# optional lockfiles (keep ONE if using npm/yarn/pnpm consistently)
+# yarn.lock
+# pnpm-lock.yaml
+```
+
